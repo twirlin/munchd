@@ -109,7 +109,7 @@ p { text-wrap: pretty; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__note { margin: 22px 0 0; font-size: 15px; color: var(--milk); max-width: 34em; }
 
-.hero__art { position: relative; justify-self: center; width: min(460px, 82vw); }
+.hero__art { position: relative; justify-self: center; width: min(460px, 86%); }
 .disc { position: relative; width: 100%; aspect-ratio: 1; cursor: pointer; z-index: 2; }
 .disc__img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 10px rgba(246,238,227,.65), 0 2px 0 12px rgba(255,255,255,.35), 0 50px 70px -36px rgba(63,25,9,.6); }
 .drop { position: absolute; left: 87.5%; top: 65.6%; width: 3.4%; margin-left: -1.7%; transform-origin: 50% 0; opacity: 0; pointer-events: none; z-index: 3; }

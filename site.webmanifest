@@ -1,0 +1,13 @@
+{
+  "name": "MUNCHD.",
+  "short_name": "MUNCHD.",
+  "description": "Brownies, handmade chocolates, sweet treats and limited drops. Cardiff, collection only.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ECE1D2",
+  "theme_color": "#ECE1D2",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This page got munched | MUNCHD.</title>
+  <meta name="robots" content="noindex">
+  <style>
+    html,body{height:100%;margin:0}
+    body{display:grid;place-items:center;background:#ECE1D2;color:#3F1909;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+    img{width:160px;height:160px;border-radius:50%;margin:0 auto 22px;display:block;box-shadow:0 0 0 8px rgba(246,238,227,.7),0 30px 40px -24px rgba(63,25,9,.6);transform:rotate(-8deg)}
+    h1{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:600;font-size:clamp(34px,7vw,56px);line-height:1;margin:0 0 12px}
+    p{margin:0 0 26px;color:#7A4E36;font-size:17px}
+    a{display:inline-block;background:#3F1909;color:#F3E7D7;text-decoration:none;font-weight:800;padding:15px 26px;border-radius:999px}
+    a:focus-visible{outline:3px solid #63B455;outline-offset:3px}
+  </style>
+</head>
+<body>
+  <main>
+    <img id="logo" alt="MUNCHD. logo">
+    <h1>This page got munched.</h1>
+    <p>Whatever was here has been eaten. The treats are still on the menu though.</p>
+    <a id="home">Back to MUNCHD.</a>
+  </main>
+  <script>
+    // works on github.io/munchd/ and on the custom domain
+    var base = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+    document.getElementById('home').href = base;
+    document.getElementById('logo').src = base + 'img/logo-256.png';
+  </script>
+</body>
+</html>
